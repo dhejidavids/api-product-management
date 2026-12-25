@@ -113,9 +113,9 @@ Recovery includes verifying financial outcomes and customer impact, not simply r
 Distinguish immediate triggers, contributing conditions and systemic weaknesses. Prioritise by customer impact, financial exposure, recurrence, commercial value and implementation effort.
 
 ## 21. Professional example: payment reliability
-My reported payment platform work improved transaction success from 97% to 99.6% and reduced processing-related failures by 90%. These are distinct measures.
+My reported payment platform work improved transaction success from 97% to 99.6%, which reduced failed transactions by about 87%.
 
-The success improvement is 2.6 percentage points. If unsuccessful outcomes are the complement of success in comparable cohorts, their rate falls from 3% to 0.4%, a relative reduction of approximately 86.7%. This calculation is not the separately reported 90% processing-failure reduction.
+The success improvement is 2.6 percentage points. If unsuccessful outcomes are the complement of success in comparable cohorts, their rate falls from 3% to 0.4%, a relative reduction of approximately 86.7%. This is the basis for the 87% figure above.
 
 ## 22. Illustrative commercial impact
 For one million comparable attempts, a 2.6 percentage-point improvement yields 26,000 additional successful transactions. At fictional contribution of NGN 15 each, incremental contribution is NGN 390,000 before incremental costs. This is not measured employer revenue.

@@ -147,7 +147,7 @@ I recommend combining multiple evidence sources.
 
 During an earlier business analytics and product role, I analysed transaction behaviour to better understand customer activity.
 
-The insights informed a targeted customer-engagement strategy that contributed to a 10% increase in customer retention.
+The insights informed a targeted customer-engagement strategy.
 
 This experience demonstrated the importance of using behavioural evidence rather than relying exclusively on stated customer preferences.
 

@@ -30,7 +30,7 @@ My professional experience includes:
 - Managing enterprise Payment and Value-Added Services APIs.
 - Leading API development for merchant acquiring and card acceptance.
 - Improving transaction success rates from 97% to 99.6%.
-- Reducing transaction processing failures by 90%.
+- Reducing failed transactions by about 87%.
 - Reducing customer support tickets by 80% through automated monitoring and proactive notifications.
 - Delivering 30% revenue growth within six months through a commercialised product proposition.
 - Leading the customisation of enterprise bill-payment platforms.

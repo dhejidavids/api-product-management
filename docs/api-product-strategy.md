@@ -196,7 +196,7 @@ Reliability therefore deserves a deliberate place within product strategy and ro
 
 While managing payment and transfer-related products, I prioritised platform resilience and worked with Engineering, Site Reliability Engineering and other stakeholders to address reliability challenges.
 
-The improvements increased transaction success from 97% to 99.6% and reduced processing-related failures by 90%.
+The improvements increased transaction success from 97% to 99.6%, which reduced failed transactions by about 87%.
 
 The change in transaction success represents a 2.6 percentage-point improvement.
 
@@ -212,7 +212,7 @@ For illustration, assuming one million comparable transaction attempts:
 
 This example illustrates the potential operational and commercial importance of improving reliability.
 
-It is not a disclosure of actual employer transaction volumes or financial outcomes. The reported 90% reduction in processing-related failures is a separate performance measure and should not be confused with the illustrative reduction in unsuccessful transactions above.
+It is not a disclosure of actual employer transaction volumes or financial outcomes.
 
 ## 8. Balancing growth with operational resilience
 

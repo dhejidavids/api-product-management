@@ -76,7 +76,7 @@ Illustrative fee NGN 50, provider A cost NGN 30, direct route cost NGN 15: gross
 ## 11. Reliability as a commercial lever
 Assume one million comparable attempts and an improvement in success from 97% to 99.6%. This produces 26,000 additional successful transactions. At fictional contribution of NGN 15 each, incremental contribution is NGN 390,000 before additional costs.
 
-My reported platform reliability outcomes include the same success-rate improvement and a separate 90% reduction in processing-related failures. The financial calculation is illustrative, not measured revenue.
+My reported platform reliability outcomes include the same success-rate improvement, which reduced failed transactions by about 87%. The financial calculation is illustrative, not measured revenue.
 
 ## 12. Merchant retention and service economics
 Evaluate customer churn, integration switching costs, support demand and settlement experience. My same-day settlement work addressed merchant access to funds, while automated biller-health monitoring and proactive notifications reduced support tickets by a reported 80%.

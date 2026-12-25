@@ -36,7 +36,7 @@ Provide a clear capability catalogue, supported use cases, eligibility requireme
 ## 6. Onboarding and access
 Define ownership of merchant registration, credential issuance, permissions, test access and production approval. Minimise avoidable handoffs while preserving security and compliance.
 
-In a previous agent onboarding initiative, I used workflow automation to reduce onboarding and POS deployment time from seven days to three. This is an operational onboarding example, not a measured improvement in developer onboarding.
+In a previous agent onboarding initiative, I used workflow automation to reduce onboarding and POS deployment time from two weeks to three to five days. This is an operational onboarding example, not a measured improvement in developer onboarding.
 
 ## 7. Time to first successful request
 Measure elapsed time from a defined access milestone to the first successful authenticated test request. Track median and upper-percentile values, abandonment and common blockers. Separate credential delays from technical integration delays.
@@ -119,7 +119,7 @@ Notify consumers about material incidents, maintenance, contract changes and rec
 Automated biller-health monitoring and proactive customer notifications reduced support tickets by a reported 80% in my experience. This is an operational support outcome, not a measured developer satisfaction score.
 
 ## 20. Reliability and developer trust
-A well-documented API still fails its consumers if underlying services are unreliable. My payment platform work improved transaction success from 97% to 99.6%, alongside a separately reported 90% reduction in processing-related failures.
+A well-documented API still fails its consumers if underlying services are unreliable. My payment platform work improved transaction success from 97% to 99.6%, which reduced failed transactions by about 87%.
 
 Use explicit definitions for availability, transaction success and latency. Distinguish transport acceptance from final financial completion.
 

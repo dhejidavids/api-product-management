@@ -124,7 +124,7 @@ Developer documentation should include authentication, environments, sample requ
 
 Monitor availability, latency, transaction success, pending ageing, reconciliation exceptions, provider health and customer support demand. Define each metric's denominator and observation period.
 
-My payment platform reliability work included improving transaction success from 97% to 99.6% and reducing processing-related failures by 90%. These are distinct reported measures, not interchangeable calculations.
+My payment platform reliability work included improving transaction success from 97% to 99.6%, which reduced failed transactions by about 87%.
 
 The Pay-with-Transfer stabilisation work illustrates the importance of improving an existing capability after launch.
 

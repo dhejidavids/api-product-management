@@ -197,7 +197,7 @@ Customer behaviour, infrastructure, regulatory requirements, commercial arrangem
 
 ### Experience in practice: Multi-country platform management
 
-While managing a multi-tenant agency banking platform serving Kenya, Ghana, the Democratic Republic of Congo and Tanzania, I had to balance common platform capabilities with country-specific business, regulatory, technical and operational requirements.
+While managing a multi-tenant agency banking platform serving Kenya, Ghana and Tanzania, I had to balance common platform capabilities with country-specific business, regulatory, technical and operational requirements.
 
 This experience highlighted the importance of distinguishing between requirements that should be supported by the core platform and those that need market-specific configuration or controlled customisation.
 

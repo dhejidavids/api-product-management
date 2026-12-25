@@ -10,6 +10,17 @@ Managing an API product requires an understanding of customer needs, technical a
 
 This repository brings together practical frameworks, illustrative technical specifications, product management resources and anonymised case studies informed by my professional experience managing enterprise API platforms and payment infrastructure.
 
+## Read the articles
+
+| Article | What it covers |
+| --- | --- |
+| [API Product Strategy](docs/api-product-strategy.md) | Building for adoption, reliability and commercial growth. |
+| [API Product Discovery](docs/api-product-discovery.md) | From customer problems to validated product opportunities. |
+| [API Lifecycle Management](docs/api-lifecycle-management.md) | A product management framework for payment APIs, from discovery to retirement. |
+| [API Monetisation](docs/api-monetisation.md) | Commercial strategy and unit economics for API products. |
+| [Developer Experience](docs/developer-experience.md) | Designing API products developers can integrate, trust and scale. |
+| [API Reliability and Metrics](docs/api-reliability-and-metrics.md) | Managing payment platform reliability as a product. |
+
 ## What this repository covers
 
 | Domain | Focus |
